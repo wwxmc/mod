@@ -83,3 +83,4 @@ gh release create exposure-polaroid-v1.1.6-26.3 ../release/exposure_polaroid-neo
 - 本仓库只移植 NeoForge，不包含 Fabric。
 - 两个模组版本号沿用上游（Exposure 1.9.21、Exposure Polaroid 1.1.6），但构建目标只有 Minecraft 26.3 / NeoForge 26.3.0.119。
 - 原始项目为 mortuusars 的 [Exposure](https://github.com/mortuusars/Exposure) 和 [ExposurePolaroid](https://github.com/mortuusars/ExposurePolaroid)，MIT 许可证；本仓库是非官方移植。
+- 这个仓库的文件完全由ai整理，我不太会用GitHub
